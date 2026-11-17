@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# PyCharm and operating system files
+.idea/
+.DS_Store
+
+# Secrets
+.env
