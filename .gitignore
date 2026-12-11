@@ -14,3 +14,6 @@ __pycache__/
 
 # Secrets
 .env
+
+# Full data downloads (small samples live in tests/)
+data/
